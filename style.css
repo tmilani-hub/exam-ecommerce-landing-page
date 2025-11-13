@@ -1,0 +1,175 @@
+* {
+	padding: 0;
+	margin: 0;
+}
+
+body {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	height: 100vh;
+}
+
+main {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	width: 70%;
+}
+
+section {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: space-between;
+	width: 45%;
+}
+
+.img {
+	gap: 20px;
+}
+
+.selectionimg {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	width: 100%;
+}
+
+.selectionimg img {
+	border-radius: 10px;
+	width: 20%;
+	height: 10vh;
+}
+
+img {
+	border-radius: 15px;
+	object-fit: cover;
+}
+
+.selectionimg img:hover {
+	opacity: 0.6;
+}
+
+.imgn1 {
+	width: 100%;
+	height: 50vh;
+}
+
+.info {
+	align-items: start;
+	gap: 20px;
+}
+
+p {
+	font-family: "Kumbh Sans", sans-serif;
+	color: rgba(105, 112, 125, 1);
+	font-weight: 700;
+	font-size: 16px;
+}
+
+.tchian {
+	font-size: 13px;
+}
+
+.toiaussi {
+	font-weight: 400;
+}
+
+h1 {
+	font-family: "Kumbh Sans", sans-serif;
+	color: rgba(29, 32, 38, 1);
+	font-weight: 700;
+	font-size: 44px;
+}
+
+.prix {
+	display: flex;
+	flex-direction: column;
+	align-items: start;
+	justify-content: center;
+	gap: 4px;
+	width: 40%;
+}
+
+.nouveauprix {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	width: 100%;
+}
+
+.nouveauprix h2 {
+	font-family: "Kumbh Sans", sans-serif;
+	color: rgba(29, 32, 38, 1);
+	font-weight: 700;
+	font-size: 28px;
+}
+.nouveauprix h3 {
+	font-family: "Kumbh Sans", sans-serif;
+	color: rgba(255, 255, 255, 1);
+	font-weight: 700;
+	font-size: 16px;
+	padding: 4px 8px;
+	border-radius: 8px;
+	background-color: black;
+}
+
+.ancienprix {
+	position: relative;
+}
+
+.achat {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	width: 100%;
+}
+
+.nbasket {
+	display: flex;
+	align-items: center;
+	justify-content: space-around;
+	width: 35%;
+	background-color: rgba(246, 248, 253, 1);
+	padding: 10px 0px;
+	border-radius: 10px;
+}
+
+.nbasket svg path:hover {
+	fill: rgba(255, 171, 106, 1);
+}
+
+.nbasket svg rect:hover {
+	fill: rgba(255, 171, 106, 1);
+}
+
+.nbasket p {
+	color: black;
+}
+
+.acheter {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 5px;
+	width: 60%;
+	padding: 10px 0px;
+	background-color: rgba(255, 126, 27, 1);
+	border-radius: 10px;
+	border: none;
+}
+
+.acheter:hover {
+	background-color: rgba(255, 171, 106, 1);
+}
+
+hr {
+	width: 100%;
+	height: 1px;
+	position: absolute;
+	top: 8px;
+	left: 0px;
+	border: none;
+	background-color: rgba(105, 112, 125, 1);
+}
